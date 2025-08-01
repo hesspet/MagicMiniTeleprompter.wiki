@@ -10,9 +10,18 @@ Mittlerweile mache ich kleinere Aktionen bei Festen, es gibt eine "Kochshow", ei
 * Bastler
 * Jongleuer
 * Bogenschütze
+* Mittelalter Darsteller
+* Ausgebildeter Bühnenpyrotechniker (inaktiv)
+* Katzenbesitzer... (Mystik Pur)
 
-wirft man alles in einen Topf kann man viel Spaß haben. Und vor allem wenn man z.B. hunderte Bücher über Zauberrei über das Internet Archive bekommen kann.
+Wirft man alles in einen Topf kann man viel Spaß haben und in recht kurzer Zeit sich dem Thema Zauberrei nähern - und vor allem wenn man z.B. hunderte Bücher über Zauberrei über das Internet Archive bekommen kann. Von denen ich einige für mich privat ins Deutsche übersetzt habe.
 
-Als spätberufener Zauberer bin ich so gut wir gar nicht in der Szene vernetzt. Es gibt einen losen Kontakt zu der Community rund um den Zaubershop [Secret Magic Store](https://secret-magic-store.de) und deren "Inner Circle". Und natürlich ist es spannend über ein solches Projekt wie dieses etwas mehr Kontakt noch in die Szene zu bekommen. :-)
+Als **spätberufener **Zauberer bin ich so gut wir gar nicht in der Szene vernetzt. Es gibt einen losen Kontakt zu der Community rund um den Zaubershop [Secret Magic Store](https://secret-magic-store.de) und deren "Inner Circle". Und natürlich ist es spannend über ein solches Projekt wie dieses etwas mehr Kontakt noch in die Szene zu bekommen. :-)
 
-Früher oder später stößt man natürlich auf das Thema Mentalismus und Namen wie [Annemann](https://de.wikipedia.org/wiki/Theodore_Annemann), [Corinda](https://en.wikipedia.org/wiki/Thirteen_Steps_to_Mentalism) und Andere. Aus diesem Blick heraus - und einer Affinität zu alles was Elektronik und Computer betrifft - ist dieses Projekt entstanden.
+Wieso dieses Projekt?
+
+Früher oder später stößt man natürlich auf das Thema Mentalismus und Namen wie [Annemann](https://de.wikipedia.org/wiki/Theodore_Annemann), [Corinda](https://en.wikipedia.org/wiki/Thirteen_Steps_to_Mentalism) und Andere. Aus diesem Blick heraus - und einer Affinität zu alles was Elektronik und Computer betrifft - ist dieses Projekt entstanden. 
+
+Microcontroller nutze ich seit Jahren für die verschiedensten Projekte, so dass dieser Schritt nur ein recht kleiner war.
+
+Für Kontakte könnt ihr mich gerne unter "hesspet @ gmx dot de" erreichen.
