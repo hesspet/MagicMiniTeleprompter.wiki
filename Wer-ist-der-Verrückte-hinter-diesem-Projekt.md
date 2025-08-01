@@ -1,4 +1,4 @@
-Mein Name ist Peter Heß, zum Zeitpunkt der Entstehung dieses Textes 62 Jahre jung. Ich bin ein Mensch, den seine Neugierde immer wieder nach vorne treibt um für sich neue Welten zu erschliessen.
+Mein Name ist Peter Heß, zum Zeitpunkt der Entstehung dieses Textes 62 Jahre jung. Ich bin ein Mensch, den seine Neugierde immer wieder nach vorne treibt, um für sich neue Welten zu erschliessen.
 
 Seit etwa 3 Jahre bin ich als spätberufener der Zauberrei verfallen. Im Prinzip Zufall. Meine Tocher macht als Clown kleinere Kinderbespielaktionen für Kindergeburtstage und im Rahmen von sozialen Projekte wie z.B. bei der Betreuung von Kinder in Flüchtlingsunterkünften kleinere Auftritte. Sie kam eines Tages zu mir: "Papa Du jonglierst doch, kennst Du nicht ein paar einfache Zauberkunststücke die ich vorführen kann...". Damit war es geschehen. Die Reise ging los...
 
