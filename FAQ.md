@@ -15,6 +15,6 @@ Technisch machbar, da die genutzte Plattform MAUI natürlich auch erlaubt eine i
 
 Alternativ, wenn ich ein Entwickler finden würde, der den iPhone Teil übernehmen würde, bitte sehr sehr gerne. Er würde jede von mir mögliche Hilfe bekommen umd die Companion App in die iOS Welt zu übertragen. Für einfache Sachen hötte ich privat noch ein iPad, das ist allerdings nicht BLE fähig.
 
-## Könnte man dies nicht auch als Webapp machen
+## Könnte man dies nicht auch als Webapp machen?
 
 Ja, auch dazu hätte ich eine etwas krude Idee. Anstelle von BLE wäre es natürlich möglich den ESP32 auch auf ein WLAN zu hängen und dann eine Webapp zu Verfügung stellen. Das wäre erst einmal eine Lösung um auch der iOS Welt einen kurzfristigen Zugang zu ermöglichen.
