@@ -1,6 +1,6 @@
-# Muss schon sein. Fragen aufgekommen sind
+# Ein FAQ uss schon sein. Fragen die aufgekommen sind...
 
-## Kann ich ein Display bei Dir fertig kaufen.
+## Kann ich ein Display bei Dir fertig kaufen?
 
 Im Moment noch nicht. Aber sollten mehr Anfragen kommen, wäre ich sicherlich in der Lage eine kleine Serie zu machen. 
 Schwierig ist es allerdings dafür einen Kundendienst etc. dafür aufrecht zu halten. Aber aktuell ist das aber erst einmal nicht geplant
