@@ -5,3 +5,5 @@ Aktuell noch etwas leer, kommt aber noch mehr zum Thema :-) Noch ist das Projekt
 * [FAQ](https://github.com/hesspet/MagicMiniTeleprompter/wiki/FAQ)- Oft gestellte Fragen
 * [Wer ist der Verrückte hinter diesem Projekt?](https://github.com/hesspet/MagicMiniTeleprompter/wiki/Wer-ist-der-Verr%C3%BCckte-hinter-diesem-Projekt)
 * Anleitungen - müssen noch geschrieben werden.... Geduld....
+** Display
+*** [Ein/Aus/Deepsleep](https://github.com/hesspet/MagicMiniTeleprompter/wiki/Display_Ein_Aus_Deepsleep)
