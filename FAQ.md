@@ -17,4 +17,4 @@ Alternativ, wenn ich ein Entwickler finden würde, der den iPhone Teil übernehm
 
 ## Könnte man dies nicht auch als Webapp machen?
 
-Ja, auch dazu hätte ich eine etwas krude Idee. Anstelle von BLE wäre es natürlich möglich den ESP32 auch auf ein WLAN zu hängen und dann eine Webapp zu Verfügung stellen. Das wäre erst einmal eine Lösung um auch der iOS Welt einen kurzfristigen Zugang zu ermöglichen.
+Ja, auch dazu hätte ich eine etwas krude Idee. Anstelle von BLE wäre es natürlich möglich den ESP32 auch auf ein WLAN zu hängen und dann eine Webapp zu Verfügung stellen. Das wäre erst einmal eine Lösung, um auch der iOS Welt einen kurzfristigen Zugang zu ermöglichen. Nachteil einer solchen Lösung ist aber natürlich der notwendige Zugang zum Internet. Hier würde sich dann z.B. ein persönlicher Hotspot anbieten, so dass man nicht auf ein WLAN im Umfeld eines Theaters oder so angewiesen wäre. Alternativ wäre ggf. zu prüfen ob man nicht sogar den Weg über eine Webasm Anwendung gehen könnte. Muss man mal darüber nachdenken....
