@@ -13,6 +13,7 @@ Mittlerweile mache ich kleinere Aktionen bei Festen, es gibt eine "Kochshow", ei
 * Mittelalter Darsteller
 * Ausgebildeter Bühnenpyrotechniker (inaktiv)
 * Katzenbesitzer... (Mystik Pur)
+* verheiratet mit einer Frau, die durchaus meine Interessen teilt und den laden in Gang hält, wenn ich mal wieder in irgendwelche Projekte abtauche. An dieser Stelle "Danke Moni"
 
 Wirft man alles in einen Topf kann man viel Spaß haben und in recht kurzer Zeit sich dem Thema Zauberrei nähern - und vor allem wenn man z.B. hunderte Bücher über Zauberrei über das Internet Archive bekommen kann. Von denen ich einige für mich privat ins Deutsche übersetzt habe.
 
