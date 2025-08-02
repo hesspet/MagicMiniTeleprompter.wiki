@@ -8,3 +8,6 @@ Aktuell noch etwas leer, kommt aber noch mehr zum Thema :-) Noch ist das Projekt
   * Display
     * [Ein/Aus/Deepsleep](https://github.com/hesspet/MagicMiniTeleprompter/wiki/Display_Ein_Aus_Deepsleep)
     * [Ladezustandsanzeigebalken](https://github.com/hesspet/MagicMiniTeleprompter/wiki/Ladezustandsanzeigebalken)
+
+# Magic
+* [Verstecke ](https://github.com/hesspet/MagicMiniTeleprompter/wiki/Magic/Verstecke)
