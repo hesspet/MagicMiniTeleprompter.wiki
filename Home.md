@@ -10,4 +10,4 @@ Aktuell noch etwas leer, kommt aber noch mehr zum Thema :-) Noch ist das Projekt
     * [Ladezustandsanzeigebalken](https://github.com/hesspet/MagicMiniTeleprompter/wiki/Ladezustandsanzeigebalken)
 
 # Magic
-* [Verstecke ](https://github.com/hesspet/MagicMiniTeleprompter/wiki/Magic/Verstecke)
+* [Verstecke](https://github.com/hesspet/MagicMiniTeleprompter/wiki/Magic-Verstecke)
