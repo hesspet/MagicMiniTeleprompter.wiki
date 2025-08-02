@@ -1,3 +1,5 @@
+# Ideensammlung wie das Gerät in der Praxis vor den Zuschauern versteckt werden kann.
+
 Im Rahmen der ersten Vorstellung kamen sofort Ideen auf wie man das Gerät vor den Augen der Zuschauer verstecken kann. Hier ein paar Ideen:
 
 * **Palmieren**- Das ist die naheliegenste Idee. Aufgrund der Größe kann jeder Künstler das Teil ohne großen Aufwand leicht in der Handfläche verstecken. Dies ist vor allem dann ein Thema, wenn man z.B. die Buttons auch für Feedbackaufgaben nutzen will, wie z.B. Motoren zu steuern oder ähnliches. Nachteil ist natürlich, das somit die Hand für andere Aktivitäten blockiert ist.
