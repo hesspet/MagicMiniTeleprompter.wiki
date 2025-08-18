@@ -1,6 +1,6 @@
 # TODO
 
-* Integrations in das Projekt. Hardware vorhanden
+* Integrations in das Projekt. Hardware vorhanden (seit 18.9.2025)
 
 # Produktseite des Herstellers
 
