@@ -27,3 +27,7 @@ Dieses schlanke und kompakte Entwicklungswerkzeug kann unbegrenzte Kreativität 
 
 Hi-End - Diese kleine "Maschine" läßt keine wünsche offen. Die Bauform und vor allem das Innenleben dürfte im DIY Bereich das Maximum sein was man von der Stange kaufen kann. Preislich ca. 35€ sind für eine komplette Fertiglösung vollkommen in Ordnung. Die Verfügbarkeit via M5STACK scheint, lt. Aussagen eines Importeurs, gegeben.
 
+# Bilder
+
+![alt](https://github.com/hesspet/MagicMiniTeleprompter/blob/main/Images/M5STACK%20%E2%80%90%20StickC%20Plus2_1.png?raw=true)
+![alt](https://github.com/hesspet/MagicMiniTeleprompter/blob/main/Images/M5STACK%20%E2%80%90%20StickC%20Plus2_2.png?raw=true)
